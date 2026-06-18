@@ -1,0 +1,56 @@
+:root {
+  /* ===== CANVAS / INK (near-black gallery, slightly warm — not flat #000) ===== */
+  --ink:        #0b0b0c;
+  --ink-raised: #141416;
+  --ink-sunken: #060607;
+
+  /* ===== TEXT (warm off-white "bone") ===== */
+  --bone:       #edeae3;
+  --bone-dim:   rgba(237, 234, 227, 0.60);
+  --bone-faint: rgba(237, 234, 227, 0.38);
+  --hair:       rgba(237, 234, 227, 0.13);
+  --hair-soft:  rgba(237, 234, 227, 0.07);
+
+  /* Accent is NOT fixed — it is supplied per-project at runtime.
+     This is the neutral fallback used by the shell. */
+  --accent: var(--bone);
+
+  /* ===== TYPE — Inter, extra-light + regular, minimalist ===== */
+  --font-display: 'Inter', system-ui, sans-serif;
+  --font-serif:   'Inter', system-ui, sans-serif; /* kept as alias; one typeface only */
+  --font-body:    'Inter', system-ui, sans-serif;
+
+  /* tracking: -3% on display, slightly tight on body */
+  --track-display: -0.03em;
+  --track-body:    -0.011em;
+  --track-label:   0.16em;
+
+  /* fluid display scale — generous + airy */
+  --fs-mega:  clamp(2.9rem, 11vw, 10rem);
+  --fs-xl:    clamp(2rem, 5.5vw, 4rem);
+  --fs-lg:    clamp(1.5rem, 3.2vw, 2.4rem);
+  --fs-md:    1.0625rem;
+  --fs-sm:    0.9375rem;
+  --fs-xs:    0.8125rem;
+  --fs-label: 0.72rem;
+
+  /* ===== SPACE ===== */
+  --pad-x: clamp(1.25rem, 5vw, 6rem);
+  --gut:   clamp(1.5rem, 4vw, 4rem);
+
+  /* ===== RADIUS (editorial = minimal) ===== */
+  --radius-chip: 999px;
+  --radius-sm: 3px;
+
+  /* ===== MOTION (from craft refs) ===== */
+  --dur-fast: 120ms;
+  --dur: 220ms;
+  --dur-slow: 340ms;
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in:  cubic-bezier(0.4, 0, 1, 1);
+  --ease-emph: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur: 0ms; --dur-slow: 1ms; }
+}
